@@ -108,6 +108,11 @@
 
   nix.optimise.automatic = true;
 
+  age.identityPaths = [
+    "/etc/age/gibson-pq.key"
+    "/etc/ssh/ssh_host_ed25519_key"
+  ];
+
   age.secrets = {
     aws-dyndns.file      = ../secrets/aws-dyndns.env.age;
     immich.file          = ../secrets/immich.env.age;
