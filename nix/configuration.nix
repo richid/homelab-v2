@@ -158,7 +158,8 @@
     upsmon.monitor.gibson.user = "upsmon";
   };
 
-  programs.zsh.enable = true;
+  programs.fuse.enable = true;
+  programs.zsh.enable  = true;
 
   users.groups.family   = {};
   users.groups.media    = {};
