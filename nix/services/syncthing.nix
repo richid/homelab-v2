@@ -5,7 +5,7 @@ in
 {
   homelab.services.syncthing = {
     image       = "lscr.io/linuxserver/syncthing";
-    version     = "2.1.7";
+    version     = "2.2.0";
     ip          = "192.168.20.236";
     uid         = 1000; # rich;
     uidMode     = "env";
