@@ -158,7 +158,8 @@
     upsmon.monitor.gibson.user = "upsmon";
   };
 
-  programs.zsh.enable = true;
+  programs.fuse.enable = true;
+  programs.zsh.enable  = true;
 
   users.groups.family   = {};
   users.groups.media    = {};
@@ -204,9 +205,7 @@
     }
   ];
 
-  services.journald.extraConfig = ''
-    SystemMaxUse=1G
-  '';
+  services.journald.settings.Journal.SystemMaxUse = "1G";
 
   services.openssh = {
     enable = true;
