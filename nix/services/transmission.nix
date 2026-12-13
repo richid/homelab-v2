@@ -5,7 +5,7 @@ in
 {
   homelab.services.transmission = {
     image       = "lscr.io/linuxserver/transmission";
-    version     = "4.1.4";
+    version     = "4.1.5";
     ip          = "192.168.20.216";
     uid         = 990;
     uidMode     = "env";
