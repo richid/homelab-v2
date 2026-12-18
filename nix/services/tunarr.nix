@@ -5,7 +5,7 @@ in
 {
   homelab.services.tunarr = {
     image       = "ghcr.io/chrisbenincasa/tunarr";
-    version     = "2026.12.0";
+    version     = "2026.12.1";
     ip          = "192.168.20.235";
     uid         = 964;
     group       = "media";
