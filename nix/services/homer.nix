@@ -9,7 +9,7 @@ in
 {
   homelab.services.homer = {
     image       = "b4bz/homer";
-    version     = "v26.12.2";
+    version     = "v26.12.3";
     ip          = "192.168.20.223";
     uid         = 986;
     caddyHost   = "home.fatsch.us";
