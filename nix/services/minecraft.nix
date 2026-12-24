@@ -5,7 +5,7 @@ in
 {
   homelab.services.minecraft-java = {
     image       = "itzg/minecraft-server";
-    version     = "2026.12.0-java21";
+    version     = "2026.12.0-java25";
     autoStart   = false;
     ip          = "192.168.20.230";
     uid         = 968;
@@ -20,7 +20,7 @@ in
       MEMORY           = "4G";
       PLUGINS          = "https://download.geysermc.org/v2/projects/geyser/versions/latest/builds/latest/downloads/spigot\nhttps://download.geysermc.org/v2/projects/floodgate/versions/latest/builds/latest/downloads/spigot";
       SPIGET_RESOURCES = "28140";
-      VERSION          = "1.21.11";
+      VERSION          = "26.3";
     };
     volumes = [
       "${svc.appPath}/java/data:/data"
