@@ -5,7 +5,7 @@ in
 {
   homelab.services.unifi = {
     image       = "lscr.io/linuxserver/unifi-network-application";
-    version     = "10.6.109";
+    version     = "10.6.111";
     ip          = "192.168.10.10";
     uid         = 975;
     uidMode     = "env";
