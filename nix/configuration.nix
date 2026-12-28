@@ -285,16 +285,6 @@
           interfaces = [ "bond0" "eno1" "enp*" ];
         };
         netstat = { };
-        #postgresql = {
-
-        #  tags = {
-        #    bucket = "database_metrics";
-        #  };
-        #}
-        #intel_powerstat = {
-        #  package_metrics = ["current_power_consumption" "thermal_design_power"];
-        #  cpu_metrics = ["cpu_frequency" "cpu_temperature"];
-        #};
         smart = {
           interval = "1h";
           path_smartctl = "${pkgs.smartmontools}/bin/smartctl";
